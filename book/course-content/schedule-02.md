@@ -134,10 +134,8 @@ a particular date it says watch a video, that is for next time!
   - MRI lab ({doc}`part 1 <../labs/LabReg-MRI-Pt1>`, {doc}`part 2 <../labs/LabReg-MRI-Pt2>`)
 - Assignments
   - Read/watch {doc}`Chapter 21: What's Next? <../chapters/24/00-what-next>`
+- Final Class!!
 
 #### Wed, Dec 16
-- Agenda
-  - Final Discussion
-  - Finish MRI lab ({doc}`part 2 <../labs/LabReg-MRI-Pt2>`)
-- Assignments
+- No Class
   - **MRI lab due Fri, Dec 18**
