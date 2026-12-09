@@ -71,6 +71,10 @@ parts:
     title: Advanced Regression (Lab 2.2)
   - file: labs/LabReg-MentalRotation.ipynb
     title: Mental Rotation (Lab 2.3)
+  - file: labs/LabReg-MRI-Pt1.ipynb
+    title: MRI (Part 1)
+  - file: labs/LabReg-MRI-Pt2.ipynb
+    title: MRI (Part 2)
 - caption: Homeworks
   chapters:
   - file: homeworks/Homework1
